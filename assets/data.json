@@ -1,0 +1,159 @@
+{
+  "profile": {
+    "name": "Md Robiul Hasan",
+    "roles": [
+      "Full-Stack Developer",
+      "UI/UX Designer",
+      "Software Architect"
+    ],
+    "availability": "Open to opportunities",
+    "intro": "Software engineering student and aspiring developer focused on learning modern web technologies and building clean, functional projects from scratch.",
+    "welcome": "Welcome to my digital space! I’m Md Robiul Hasan—a passionate learner exploring the world of web development and technology. Feel free to look around, check out my latest projects, and follow along on my learning journey.",
+    "photo": "assets/profile.jpg.jpg",
+    "location": "Khanty-Mansiysk,Russia",
+    "cvNote": "Print this page or use the button above to save it as a PDF."
+  },
+  "about": {
+    "intro": "Hi, I’m Md Robiul Hasan, currently pursuing my studies in Software Engineering and Artificial Intelligence. As a passionate learner, I am focused on building a strong foundation in programming, web development, and AI concepts through hands-on practice. I use this website to document my learning journey, share my projects, and write about my experiences in technology and beyond.",
+    "background": "Originally from Bangladesh, I am currently pursuing my studies in Software Engineering and Artificial Intelligence in Russia. My journey into technology started with simple curiosity about how websites and intelligent software work behind the scenes. That curiosity soon turned into a passion, leading me to write my first lines of code, explore AI tools, and build personal projects from scratch.",
+    "interests": "Outside of coding and studies, I enjoy traveling to new places, exploring different cultures, photography, and staying curious about emerging tech trends.",
+    "goals": "My current goal is to build a strong foundation in software engineering and artificial intelligence, create impactful real-world projects, and continuously grow as a developer ready to solve meaningful problems.",
+    "aspirations": "I aspire to become a skilled Software Engineer and AI Specialist who builds intelligent, scalable applications that solve real-world problems and make a positive impact through technology."
+  },
+  "social": {
+    "email": "mdrobiulhasan3966@gmail.com",
+    "github": "",
+    "linkedin": "",
+    "telegram": "t.me/robiul0181",
+    "whatsapp": "wa.me/md_robiul_hasan14",
+    "x": "",
+    "website": ""
+  },
+  "skills": [
+    {
+      "name": "C++",
+      "level": null
+    },
+    {
+      "name": "HTML",
+      "level": null
+    },
+    {
+      "name": "CSS",
+      "level": null
+    },
+    {
+      "name": "JavaScript",
+      "level": null
+    },
+    {
+      "name": "Programming",
+      "level": null
+    },
+    {
+      "name": "Web Development",
+      "level": null
+    }
+  ],
+  "projects": [
+    {
+      "title": "Your first project",
+      "description": "[Replace this with a real project: what it does, who it is for, and what you learned building it.]",
+      "tech": [
+        "Technology",
+        "Technology"
+      ],
+      "thumb": "",
+      "repo": "",
+      "demo": "",
+      "status": "In progress"
+    }
+  ],
+  "timeline": [],
+  "education": [
+    {
+      "institution": "Yugra State University",
+      "degree": "Bachelor",
+      "subject": "Software Engineering and Artificial Intelligence",
+      "start": "2026",
+      "end": "2030",
+      "location": "Khanty-Mansiysk,Russia",
+      "description": "Currently pursuing a degree in Software Engineering and Artificial Intelligence, focusing on programming fundamentals, web development, algorithms, and modern AI concepts through hands-on projects.",
+      "certificate": ""
+    },
+    {
+      "institution": "Luxmipur Govt College",
+      "degree": "Higher Secondary Certificate (HSC)",
+      "subject": "Humanities",
+      "start": "2023",
+      "end": "2024",
+      "location": "Lakshmipur,Bangladesh",
+      "description": "Information and Communication Technology (ICT), Economics,\nCivics and Good Governance, Islamic History and Culture,\nSocial Work, English, and Bengali. Final Result: GPA 4.42 out of\n5.00",
+      "certificate": ""
+    },
+    {
+      "institution": "Digholli High School",
+      "degree": "Secondary School Certificate (SSC)",
+      "subject": "Science",
+      "start": "2020",
+      "end": "2022",
+      "location": "Lakshmipur,Bangladesh",
+      "description": "Physics, Chemistry, General Mathematics, Higher Mathematics,\nBiology, Information and Communication Technology (ICT),\nEnglish, and Bengali. Final Result: GPA 5.00 out of 5.00.",
+      "certificate": ""
+    }
+  ],
+  "achievements": [],
+  "volunteering": [],
+  "gallery": [],
+  "posts": [],
+  "travel": [
+    {
+      "city": "Moscow",
+      "country": "Russia",
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "date": "",
+      "memory": "[Add your personal memory of this place.]",
+      "description": "[Add a description of the trip, the places you saw and what stood out.]",
+      "photos": []
+    },
+    {
+      "city": "Khanty-Mansiysk",
+      "country": "Russia",
+      "lat": 61.0042,
+      "lng": 69.0019,
+      "date": "",
+      "memory": "[Add your personal memory of this place.]",
+      "description": "[Add a description of the trip, the places you saw and what stood out.]",
+      "photos": []
+    }
+  ],
+  "settings": {
+    "tagline": "Personal portfolio, travel journal and digital profile",
+    "siteUrl": "",
+    "mapStyle": "https://demotiles.maplibre.org/style.json",
+    "formEndpoint": "",
+    "clockCities": [
+      {
+        "label": "Moscow",
+        "tz": "Europe/Moscow"
+      },
+      {
+        "label": "Khanty-Mansiysk",
+        "tz": "Asia/Yekaterinburg"
+      },
+      {
+        "label": "London",
+        "tz": "Europe/London"
+      },
+      {
+        "label": "New York",
+        "tz": "America/New_York"
+      },
+      {
+        "label": "Tokyo",
+        "tz": "Asia/Tokyo"
+      }
+    ]
+  }
+}
