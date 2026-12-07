@@ -1,3 +1,139 @@
 {
-  "_note": "Replace this file with the site-data.json exported from admin.html so visitors see your content."
+  "profile": {
+    "name": "Md Robiul Hasan",
+    "roles": [
+      "Full-Stack Developer",
+      "UI/UX Designer",
+      "Software Architect"
+    ],
+    "availability": "Open to opportunities",
+    "intro": "[Add your professional introduction here — one or two sentences about what you build and who you help.]",
+    "welcome": "[Add a short welcome message for visitors.]",
+    "photo": "assets/profile.jpg.jpg",
+    "location": "Khanty-Mansiysk,Russia",
+    "cvNote": "Print this page or use the button above to save it as a PDF."
+  },
+  "about": {
+    "intro": "[Write your personal introduction here.]",
+    "background": "[Your background, where you are from and how you started.]",
+    "interests": "[Your interests outside of work.]",
+    "goals": "[The personal goals you are working towards.]",
+    "aspirations": "[Your professional aspirations.]"
+  },
+  "social": {
+    "email": "",
+    "github": "",
+    "linkedin": "",
+    "telegram": "",
+    "whatsapp": "",
+    "x": "",
+    "website": ""
+  },
+  "skills": [
+    {
+      "name": "C++",
+      "level": null
+    },
+    {
+      "name": "HTML",
+      "level": null
+    },
+    {
+      "name": "CSS",
+      "level": null
+    },
+    {
+      "name": "JavaScript",
+      "level": null
+    },
+    {
+      "name": "Programming",
+      "level": null
+    },
+    {
+      "name": "Web Development",
+      "level": null
+    }
+  ],
+  "projects": [
+    {
+      "title": "Your first project",
+      "description": "[Replace this with a real project: what it does, who it is for, and what you learned building it.]",
+      "tech": [
+        "Technology",
+        "Technology"
+      ],
+      "thumb": "",
+      "repo": "",
+      "demo": "",
+      "status": "In progress"
+    }
+  ],
+  "timeline": [],
+  "education": [
+    {
+      "institution": "[Institution name]",
+      "degree": "[Degree or qualification]",
+      "subject": "[Subject]",
+      "start": "[Start year]",
+      "end": "[End year]",
+      "location": "[Location]",
+      "description": "[Short description of your studies.]",
+      "certificate": ""
+    }
+  ],
+  "achievements": [],
+  "volunteering": [],
+  "gallery": [],
+  "posts": [],
+  "travel": [
+    {
+      "city": "Moscow",
+      "country": "Russia",
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "date": "",
+      "memory": "[Add your personal memory of this place.]",
+      "description": "[Add a description of the trip, the places you saw and what stood out.]",
+      "photos": []
+    },
+    {
+      "city": "Khanty-Mansiysk",
+      "country": "Russia",
+      "lat": 61.0042,
+      "lng": 69.0019,
+      "date": "",
+      "memory": "[Add your personal memory of this place.]",
+      "description": "[Add a description of the trip, the places you saw and what stood out.]",
+      "photos": []
+    }
+  ],
+  "settings": {
+    "tagline": "Personal portfolio, travel journal and digital profile",
+    "siteUrl": "",
+    "mapStyle": "https://demotiles.maplibre.org/style.json",
+    "formEndpoint": "",
+    "clockCities": [
+      {
+        "label": "Moscow",
+        "tz": "Europe/Moscow"
+      },
+      {
+        "label": "Khanty-Mansiysk",
+        "tz": "Asia/Yekaterinburg"
+      },
+      {
+        "label": "London",
+        "tz": "Europe/London"
+      },
+      {
+        "label": "New York",
+        "tz": "America/New_York"
+      },
+      {
+        "label": "Tokyo",
+        "tz": "Asia/Tokyo"
+      }
+    ]
+  }
 }
