@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Admin — Md Robiul Hasan</title>
+  <meta name="theme-color" content="#050a16" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-dot"></span><span data-field="profile.name">Md Robiul Hasan</span></a>
+      <div class="nav-actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Switch theme">☀</button>
+        <a class="btn btn-sm btn-ghost" href="index.html">View site</a>
+        <button class="icon-btn menu-btn" id="adminSignOut" title="Sign out" aria-label="Sign out">⏻</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Passphrase gate -->
+    <section class="admin-login card" id="gate" hidden>
+      <h1 style="font-size:1.6rem">Admin access</h1>
+      <p class="muted small" id="gateIntro">Enter your passphrase to manage the website content.</p>
+      <form class="form" id="gateForm" style="margin-top:16px">
+        <label class="field"><span id="gateLabel">Passphrase</span><input type="password" name="passphrase" autocomplete="current-password" required /></label>
+        <label class="field" id="confirmWrap" hidden><span>Confirm passphrase</span><input type="password" name="confirm" autocomplete="new-password" /></label>
+        <button class="btn btn-block" type="submit" id="gateSubmit">Unlock</button>
+        <p class="field-error" id="gateError" role="alert"></p>
+      </form>
+      <p class="notice" style="text-align:left;margin-top:18px">
+        This dashboard stores your edits in this browser. Export the JSON file from the dashboard and
+        upload it with the site so visitors see your content. Real server-side login for a public site
+        needs a backend — see the README.
+      </p>
+    </section>
+
+    <!-- Dashboard -->
+    <section class="admin-shell" id="dash" hidden>
+      <aside class="admin-nav" data-admin-nav aria-label="Dashboard sections"></aside>
+      <div class="admin-main">
+        <div class="admin-head">
+          <div>
+            <h1 style="font-size:1.5rem;margin:0">Dashboard</h1>
+            <p class="muted small" style="margin:0">Edit content, then export to publish.</p>
+          </div>
+          <div class="admin-toolbar" style="margin:0">
+            <button class="btn btn-sm" id="exportBtn">Export site-data.json</button>
+            <label class="btn btn-sm btn-ghost" style="cursor:pointer">Import JSON
+              <input type="file" id="importInput" accept="application/json" hidden />
+            </label>
+          </div>
+        </div>
+
+        <div data-admin-panels></div>
+
+        <div class="danger-zone">
+          <h4>Danger zone</h4>
+          <p class="muted small">Reset all content back to the shipped defaults. Export first if you want a backup.</p>
+          <button class="mini-btn danger" id="resetBtn">Reset all content</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

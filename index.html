@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Md Robiul Hasan — Portfolio &amp; Digital Hub</title>
+  <meta name="description" content="Personal portfolio, travel journal and digital profile of Md Robiul Hasan — full-stack developer, UI/UX designer and software architect." />
+  <meta name="theme-color" content="#050a16" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Md Robiul Hasan — Portfolio &amp; Digital Hub" />
+  <meta property="og:description" content="Personal portfolio, travel journal and digital profile." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-dot"></span><span data-field="profile.name">Md Robiul Hasan</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html#about">About</a>
+        <a href="travel.html">Travel</a>
+        <a href="index.html#work">Work</a>
+        <a href="blog.html">Journal</a>
+        <a href="cv.html">CV</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Switch theme">☀</button>
+        <a class="btn btn-sm btn-ghost" href="admin.html">Admin</a>
+        <button class="icon-btn menu-btn" data-menu-toggle aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="badge" data-field="profile.availability">Open to opportunities</span>
+          <h1>Hi, I'm <span class="grad-text" data-field="profile.name">Md Robiul Hasan</span></h1>
+          <p class="typing-wrap"><span data-typing data-phrases="[]"></span><span class="caret" aria-hidden="true"></span></p>
+          <p class="lede" data-field="profile.intro"></p>
+          <div class="hero-cta">
+            <a class="btn" href="travel.html">Explore My Journey</a>
+            <a class="btn btn-ghost" href="cv.html">Download CV</a>
+          </div>
+          <div class="hero-meta">
+            <span>Based in <strong data-field="profile.location">—</strong></span>
+            <span><strong data-count="travel-cities">0</strong> cities visited</span>
+            <span><strong data-count="travel-countries">0</strong> countries</span>
+          </div>
+        </div>
+        <div class="avatar-wrap">
+          <div class="avatar" data-avatar>
+            <span class="avatar-initial" data-initial>MRH</span>
+          </div>
+          <div class="avatar-glow" aria-hidden="true"></div>
+          <div class="orbit" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">About me</span>
+          <h2>A developer with a traveller's curiosity</h2>
+          <p class="muted" data-field="profile.welcome"></p>
+        </div>
+        <div class="split">
+          <div class="card reveal"><h3>Introduction</h3><p class="muted" data-field="about.intro"></p></div>
+          <div class="card reveal"><h3>Background</h3><p class="muted" data-field="about.background"></p></div>
+          <div class="card reveal"><h3>Interests</h3><p class="muted" data-field="about.interests"></p></div>
+          <div class="card reveal"><h3>Goals &amp; aspirations</h3><p class="muted" data-field="about.goals"></p><p class="muted" data-field="about.aspirations"></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Technical skills</span>
+          <h2>What I work with</h2>
+          <p class="muted">Proficiency levels are shown only where I have set them — no invented percentages.</p>
+        </div>
+        <div class="grid grid-auto" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Selected work</span>
+          <h2>Projects</h2>
+        </div>
+        <div class="grid grid-auto" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Life timeline</span>
+          <h2>Moments that shaped the path</h2>
+        </div>
+        <div id="timelineWrap"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Education</span>
+          <h2>Studies &amp; qualifications</h2>
+        </div>
+        <div class="grid grid-auto" id="educationGrid"></div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Achievements</span>
+          <h2>Certificates &amp; recognition</h2>
+        </div>
+        <div class="grid grid-auto" id="achievementsGrid"></div>
+      </div>
+    </section>
+
+    <!-- SOCIAL WORK -->
+    <section class="section" id="social-work">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Social work</span>
+          <h2>Volunteering &amp; community</h2>
+        </div>
+        <div class="grid grid-auto" id="volunteerGrid"></div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Gallery</span>
+          <h2>Photographs</h2>
+        </div>
+        <div class="filters" id="galleryFilters"></div>
+        <div class="gallery" id="galleryGrid"></div>
+        <dialog class="lightbox" id="lightbox">
+          <img alt="" id="lightboxImg" />
+          <p id="lightboxCap"></p>
+        </dialog>
+      </div>
+    </section>
+
+    <!-- JOURNAL TEASER -->
+    <section class="section" id="journal">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Journal</span>
+          <h2>Latest writing</h2>
+        </div>
+        <div class="grid grid-auto" id="latestPosts"></div>
+        <p style="margin-top:24px"><a class="btn btn-ghost" href="blog.html">Read the journal</a></p>
+      </div>
+    </section>
+
+    <!-- WORLD CLOCK -->
+    <section class="section" id="clock">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">World clock</span>
+          <h2>Where I am, and where I've been</h2>
+        </div>
+        <div class="clock-grid" data-clocks></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="split">
+          <div class="reveal">
+            <span class="eyebrow">Contact</span>
+            <h2>Let's build something</h2>
+            <p class="muted">Send a message and I'll get back to you. Links to my profiles are below.</p>
+            <div class="chips" id="contactLinks"></div>
+          </div>
+          <form class="card form reveal" data-contact-form novalidate>
+            <label class="field"><span>Your name</span><input name="name" type="text" autocomplete="name" required /><em class="field-error" data-err="name"></em></label>
+            <label class="field"><span>Your email</span><input name="email" type="email" autocomplete="email" required /><em class="field-error" data-err="email"></em></label>
+            <label class="field"><span>Message</span><textarea name="message" required></textarea><em class="field-error" data-err="message"></em></label>
+            <label class="hp" aria-hidden="true">Leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
+            <button class="btn btn-block" type="submit">Send message</button>
+            <p class="form-status" data-contact-status role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span data-year>2026</span> <span data-field="profile.name">Md Robiul Hasan</span>. All rights reserved.</span>
+      <nav class="footer-links">
+        <a href="travel.html">Travel</a>
+        <a href="blog.html">Journal</a>
+        <a href="cv.html">CV</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/pages.js"></script>
+  <script>
+    (async function () {
+      const data = await SiteData.loadAsync();
+      MRH_PAGES.boot(data);
+    })();
+  </script>
+</body>
+</html>

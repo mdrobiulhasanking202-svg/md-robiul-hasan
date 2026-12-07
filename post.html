@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Article — Md Robiul Hasan</title>
+  <meta name="description" content="An article from the journal of Md Robiul Hasan." />
+  <meta name="theme-color" content="#050a16" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-dot"></span><span data-field="profile.name">Md Robiul Hasan</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html#about">About</a>
+        <a href="travel.html">Travel</a>
+        <a href="index.html#work">Work</a>
+        <a href="blog.html">Journal</a>
+        <a href="cv.html">CV</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Switch theme">☀</button>
+        <button class="icon-btn menu-btn" data-menu-toggle aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding:clamp(30px,6vw,60px) 0 70px">
+    <div class="container">
+      <div class="article" data-post></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span data-year>2026</span> <span data-field="profile.name">Md Robiul Hasan</span>.</span>
+      <nav class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="blog.html">Journal</a>
+        <a href="cv.html">CV</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/pages.js"></script>
+  <script src="assets/js/blog.js"></script>
+  <script>
+    (async function () {
+      const data = await SiteData.loadAsync();
+      MRH_PAGES.boot(data);
+      MRH_BLOG.post(data);
+    })();
+  </script>
+</body>
+</html>

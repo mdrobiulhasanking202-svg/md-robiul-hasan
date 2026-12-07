@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Journal — Md Robiul Hasan</title>
+  <meta name="description" content="Travel stories, programming notes and personal thoughts by Md Robiul Hasan." />
+  <meta name="theme-color" content="#050a16" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-dot"></span><span data-field="profile.name">Md Robiul Hasan</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html#about">About</a>
+        <a href="travel.html">Travel</a>
+        <a href="index.html#work">Work</a>
+        <a href="blog.html">Journal</a>
+        <a href="cv.html">CV</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Switch theme">☀</button>
+        <a class="btn btn-sm btn-ghost" href="admin.html">Admin</a>
+        <button class="icon-btn menu-btn" data-menu-toggle aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <a class="back-link" href="index.html">← Home</a>
+        <span class="eyebrow">Journal</span>
+        <h1>Notes, stories and <span class="grad-text">lessons</span></h1>
+        <p>Travel experiences, technology articles, tutorials and personal thoughts.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:22px">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filters" data-post-filters style="margin:0"></div>
+          <label class="sr-only" for="postSearch">Search articles</label>
+          <input id="postSearch" type="search" placeholder="Search articles…" data-post-search />
+        </div>
+        <div class="grid grid-auto" data-posts></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span data-year>2026</span> <span data-field="profile.name">Md Robiul Hasan</span>.</span>
+      <nav class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="travel.html">Travel</a>
+        <a href="cv.html">CV</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/pages.js"></script>
+  <script src="assets/js/blog.js"></script>
+  <script>
+    (async function () {
+      const data = await SiteData.loadAsync();
+      MRH_PAGES.boot(data);
+      MRH_BLOG.list(data);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Travel Journey — Md Robiul Hasan</title>
+  <meta name="description" content="An interactive map of the cities and countries I have visited, with memories and photographs." />
+  <meta name="theme-color" content="#050a16" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-dot"></span><span data-field="profile.name">Md Robiul Hasan</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html#about">About</a>
+        <a href="travel.html">Travel</a>
+        <a href="index.html#work">Work</a>
+        <a href="blog.html">Journal</a>
+        <a href="cv.html">CV</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Switch theme">☀</button>
+        <a class="btn btn-sm btn-ghost" href="admin.html">Admin</a>
+        <button class="icon-btn menu-btn" data-menu-toggle aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <a class="back-link" href="index.html">← Home</a>
+        <span class="eyebrow">Travel journey</span>
+        <h1>Places I have <span class="grad-text">been</span></h1>
+        <p>Every pin on this map is a real trip. Tap a marker to read the memory, the dates and the photographs for that place.</p>
+        <div class="stat-row" data-travel-stats style="margin-top:24px"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:24px">
+      <div class="container">
+        <div class="map-layout">
+          <div class="map-shell">
+            <div id="map"></div>
+          </div>
+          <aside class="card map-panel" data-travel-panel></aside>
+        </div>
+
+        <div class="split" style="margin-top:26px;grid-template-columns:1fr 1fr">
+          <div>
+            <h3>All locations</h3>
+            <p class="muted small">Cities appear here as soon as they are added in the admin dashboard.</p>
+            <div class="travel-list" data-travel-list></div>
+          </div>
+          <div class="card">
+            <h3>Reading the map</h3>
+            <ul class="chips" style="flex-direction:column;align-items:flex-start;margin-top:10px">
+              <li class="chip">Scroll or pinch to zoom</li>
+              <li class="chip">Drag to pan across the world</li>
+              <li class="chip">Tap a cyan marker for the full story</li>
+              <li class="chip">Use the + / − buttons on small screens</li>
+            </ul>
+            <p class="notice">Dates, memories and photos are only shown when they have been added — nothing is invented.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span data-year>2026</span> <span data-field="profile.name">Md Robiul Hasan</span>.</span>
+      <nav class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="blog.html">Journal</a>
+        <a href="cv.html">CV</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/pages.js"></script>
+  <script src="assets/js/travel.js"></script>
+  <script>
+    (async function () {
+      const data = await SiteData.loadAsync();
+      MRH_PAGES.boot(data);
+      MRH_TRAVEL(data);
+    })();
+  </script>
+</body>
+</html>
